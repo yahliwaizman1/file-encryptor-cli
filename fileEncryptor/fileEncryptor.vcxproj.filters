@@ -21,12 +21,18 @@
     <ClCompile Include="XorCipher.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="AeadCipher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Cipher.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="XorCipher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AeadCipher.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

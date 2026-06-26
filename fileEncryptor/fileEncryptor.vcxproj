@@ -124,11 +124,13 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="AeadCipher.cpp" />
+    <ClCompile Include="AesGcmCipher.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="XorCipher.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AeadCipher.h" />
+    <ClInclude Include="AesGcmCipher.h" />
     <ClInclude Include="Cipher.h" />
     <ClInclude Include="XorCipher.h" />
   </ItemGroup>

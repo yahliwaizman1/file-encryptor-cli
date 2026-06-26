@@ -48,7 +48,7 @@
               "RelativeDocumentMoniker": "AeadCipher.cpp",
               "ToolTip": "C:\\Users\\Cyber_Magshimim\\OneDrive\\Desktop\\miniproj\\file-encryptor-cli\\fileEncryptor\\AeadCipher.cpp",
               "RelativeToolTip": "AeadCipher.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-06-25T11:56:22.227Z",
               "EditorCaption": ""
@@ -63,8 +63,7 @@
               "RelativeToolTip": "AeadCipher.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-06-25T11:53:46.782Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-25T11:53:46.782Z"
             },
             {
               "$type": "Document",
@@ -88,8 +87,7 @@
               "RelativeToolTip": "XorCipher.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-06-25T11:32:23.914Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-25T11:32:23.914Z"
             },
             {
               "$type": "Document",

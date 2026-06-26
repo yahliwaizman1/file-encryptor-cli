@@ -126,6 +126,8 @@
     <ClCompile Include="AeadCipher.cpp" />
     <ClCompile Include="AesGcmCipher.cpp" />
     <ClCompile Include="ChaChaCipher.cpp" />
+    <ClCompile Include="CipherFactory.cpp" />
+    <ClCompile Include="FileVault.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="XorCipher.cpp" />
   </ItemGroup>
@@ -134,6 +136,8 @@
     <ClInclude Include="AesGcmCipher.h" />
     <ClInclude Include="ChaChaCipher.h" />
     <ClInclude Include="Cipher.h" />
+    <ClInclude Include="CipherFactory.h" />
+    <ClInclude Include="FileVault.h" />
     <ClInclude Include="XorCipher.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
